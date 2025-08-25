@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+celery
+redis
+openai
+pydantic
+python-dotenv
+groq
