@@ -26,6 +26,6 @@ def get_status(task_id: str):
     if task.state == "SUCCESS":
         return TaskStatus(status="completed", task_id=task_id, result=task.result)
     elif task.state == "PENDING":
-        return TaskStatus(status="pending", task_id=task_id, result=None)
+        return TaskStatus(status="pending", task_id=task_id, result="")
     else:
         return TaskStatus(status="failed", task_id=task_id, result=str(task.info))
